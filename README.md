@@ -41,6 +41,16 @@ EC FusionKit
 
 EC-FusionKit is available in two editions:
 
+## Support Development
+
+USDT (TRC20):
+
+![USDT TRC20 Donation](images/usdt-trc20-qr.jpg)
+
+Address:
+`TWJxB5izJwCg7Q2cTVFkp9ZjamsFmE2UqV`
+
+
 ### Free Version
 Includes all standard features, except Pro-exclusive functions.
 

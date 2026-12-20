@@ -6,7 +6,9 @@ Third-party Android UI for Agilent (KeySight) oscilloscope binary file viewer
 
 Last updated: 2026-07-12
 
-[Download EC-FusionKit-v1.13.8.apk](https://github.com/EmbeddedChan/otdr-sor-viewer/raw/main/apk/EC-FusionKit-v1.13.8.apk)
+This app has been integrated into EC-FusionKit.
+👉 **EC-FusionKit**  
+https://github.com/EmbeddedChan/otdr-sor-viewer
 
 ```text
 EC FusionKit
